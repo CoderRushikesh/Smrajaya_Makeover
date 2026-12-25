@@ -49,7 +49,7 @@ Thank you for visiting Makeup Samrajya. Stay connected with us on social media f
       {/* Bottom Section */}
     {/* Bottom Section */}
 {/* Bottom Section */}
-<div className="footer-bottom">
+{/* <div className="footer-bottom">
   <p>
     Designed With ❤️ By <strong>Rushikesh Kamble</strong> | 
     Mobile: <a href="tel:+917709200299">7709 200 299</a> | 
@@ -69,7 +69,7 @@ Thank you for visiting Makeup Samrajya. Stay connected with us on social media f
       <FaWhatsapp size={20} />
     </a>
   </p>
-</div>
+</div> */}
     </footer>
   );
 };
