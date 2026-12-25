@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from "react";
 import "../css/HeroSlider.css";
-import slide1 from "../image/nav3.jpeg";
-import slide2 from "../image/services.png";
-import slide3 from "../image/nav1.jpeg";
+import slide1 from "../image/makeUpArtist.png";
+import slide2 from "../image/MakeupArtist3.png";
+import slide3 from "../image/services.png";
 
 const slides = [slide1, slide2, slide3];
 
